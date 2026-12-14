@@ -159,11 +159,10 @@ export const de: Record<MessageKey, Message> = {
   'pwa.installAppBenefit':
     'Öffne die App mit einem Tipp ohne Adressleiste. Die Score-Erfassung funktioniert auch ohne Empfang.',
   'pwa.installIosTitle': 'Zum Home-Bildschirm hinzufügen',
-  'pwa.installIosHint':
-    'Tippe in Safari auf „Teilen“ und wähle „Zum Home-Bildschirm“.',
+  'pwa.installIosHint': 'Tippe in Safari auf Teilen und wähle Zum Home-Bildschirm.',
   'pwa.installBrowserTitle': 'App installieren',
   'pwa.installBrowserHint':
-    'Öffne das Browser-Menü und wähle „App installieren“ oder „Zum Startbildschirm hinzufügen“.',
+    'Öffne das Browser-Menü und wähle App installieren oder Zum Startbildschirm hinzufügen.',
   'pwa.installClose': 'Anleitung schließen',
   'setup.start': 'Runde starten',
   'setup.language': 'Sprache',
@@ -219,19 +218,24 @@ export const de: Record<MessageKey, Message> = {
   'bonus.double.name': 'Doppelter Einsatz',
   'bonus.double.description': 'Ermöglicht das Verdoppeln des Einsatzes auf dem Loch.',
   'bonus.longest.name': 'Longest',
-  'bonus.longest.description': 'Longest Drive; nur auf Par-5-Löchern, für einen einzelnen Spieler.',
+  'bonus.longest.description':
+    'Longest Drive; nur auf Par-5-Löchern, für einen einzelnen Spieler.',
   'bonus.nearest.name': 'Nearest',
-  'bonus.nearest.description': 'Nearest to the Pin; nur auf Par 3, für einen einzelnen Spieler.',
+  'bonus.nearest.description':
+    'Nearest to the Pin; nur auf Par 3, für einen einzelnen Spieler.',
   'bonus.bunker.name': 'Bunker (Sandie)',
-  'bonus.bunker.description': 'Aus dem Bunker gespielt und trotzdem ein gutes Ergebnis erzielt.',
+  'bonus.bunker.description':
+    'Aus dem Bunker gespielt und trotzdem ein gutes Ergebnis erzielt.',
   'bonus.doubleBunker.name': 'Doppelbunker',
   'bonus.doubleBunker.description': 'Zwei Bunker auf einem einzigen Loch.',
   'bonus.water.name': 'Wasser',
   'bonus.water.description': 'Ball im Wasser und trotzdem ein gutes Ergebnis erzielt.',
   'bonus.barkie.name': 'Barkie',
-  'bonus.barkie.description': 'Einen Baum getroffen und trotzdem ein gutes Ergebnis erzielt.',
+  'bonus.barkie.description':
+    'Einen Baum getroffen und trotzdem ein gutes Ergebnis erzielt.',
   'bonus.arnie.name': 'Arnie',
-  'bonus.arnie.description': 'Ein gutes Ergebnis erzielt, ohne jemals auf dem Fairway gewesen zu sein.',
+  'bonus.arnie.description':
+    'Ein gutes Ergebnis erzielt, ohne jemals auf dem Fairway gewesen zu sein.',
 
   // --- scoring settings ---------------------------------------------------
   'gameSettings.title': 'Wertung',
@@ -245,7 +249,7 @@ export const de: Record<MessageKey, Message> = {
     'Die Wertungseinstellungen wurden geändert. Aktuelle Runde ebenfalls damit neu berechnen? Eingetragene Scores bleiben erhalten, nur Punkte und Geld ändern sich.',
   'gameSettings.noOptions': 'Diese Spielform hat keine weiteren Wertungsoptionen.',
   'gameSettings.extraPoints': 'Extrapunkte',
-  'gameSettings.bonusValue': 'Wert des Bonus „{name}“',
+  'gameSettings.bonusValue': 'Wert des {name} Bonus',
   'gameSettings.decreaseValue': 'Wert verringern: {name}',
   'gameSettings.increaseValue': 'Wert erhöhen: {name}',
   'gameSettings.pointsSuffix': 'Pkt.',
@@ -293,7 +297,8 @@ export const de: Record<MessageKey, Message> = {
   'results.archived': 'Archivierte Runde',
   'results.final': 'Ergebnisse',
   'results.live': 'Zwischenstand',
-  'results.onlyPlayed': 'Es werden nur Löcher gezählt, für die bereits ein Score vorliegt.',
+  'results.onlyPlayed':
+    'Es werden nur Löcher gezählt, für die bereits ein Score vorliegt.',
   'results.conceded':
     'Geschenkte Löcher: {holes} – die Paarung hat dort das Gesamtergebnis verloren.',
   'results.unplayed':
@@ -347,7 +352,7 @@ export const de: Record<MessageKey, Message> = {
   'backup.exportTitle': 'Sichern',
   'backup.download': 'Sicherung herunterladen',
   'backup.downloadHint':
-    'Eine JSON-Datei mit allem: der laufenden Runde, dem Archiv, der Spielerliste und den Wertungseinstellungen. Auf dem iPhone wird die Datei über das Teilen-Menü angeboten – speichere sie unter „Dateien“ oder sende sie dir per E-Mail.',
+    'Eine JSON-Datei mit allem: der laufenden Runde, dem Archiv, der Spielerliste und den Wertungseinstellungen. Auf dem iPhone wird die Datei über das Teilen-Menü angeboten – speichere sie unter Dateien oder sende sie dir per E-Mail.',
   'backup.downloaded': 'Die Sicherung wurde heruntergeladen.',
   'backup.importTitle': 'Aus Sicherung wiederherstellen',
   'backup.merge': 'Zusammenführen',
@@ -518,7 +523,8 @@ export const de: Record<MessageKey, Message> = {
   'games.stableford.rules':
     'Wird im Einzel gespielt, 1 bis 4 Spieler. Jedes Loch bringt Punkte im Verhältnis zum Par: Par 2 Punkte, Birdie 3, Eagle 4, Bogey 1, Doppelbogey oder schlechter 0 Punkte. Bei aktiver Nettowertung zählt das Ergebnis nach Abzug der Vorgabeschläge, die ein Spieler an dem Loch gemäß Vorgabeindex (SI) erhält. Der Spieler mit den meisten Punkten gewinnt.',
   'games.dots.name': 'Dots',
-  'games.dots.tagline': 'Nine Dot oder Six Dot · Punkte nach Platzierung am Loch, drei Spieler',
+  'games.dots.tagline':
+    'Nine Dot oder Six Dot · Punkte nach Platzierung am Loch, drei Spieler',
   'games.dots.rules':
     'Ein Spiel für drei Spieler. An jedem Loch steht eine feste Punktzahl auf dem Spiel und wird nach Platzierung aufgeteilt. Nine Dot vergibt 9 Punkte: 5-3-1, 4-4-1 bei Gleichstand der beiden Besten, 5-2-2 bei Gleichstand der beiden Schlechtesten und 3-3-3 bei Gleichstand aller drei. Six Dot vergibt 6 Punkte: 4-2-0, 3-3-0, 4-1-1 und 2-2-2. Die Variante und beide Zusatzregeln werden in den Wertungseinstellungen festgelegt.',
 
@@ -535,8 +541,7 @@ export const de: Record<MessageKey, Message> = {
   'breakdown.doubled': 'Dieses Loch zählt doppelt.',
   'breakdown.pending': 'eingetragen von {name} – noch nicht bestätigt',
   'breakdown.forfeited': 'verfallen, eingetragen von {name}',
-  'breakdown.handicapOn':
-    'Birdies und Eagles werden netto bewertet (Handicap anwenden).',
+  'breakdown.handicapOn': 'Birdies und Eagles werden netto bewertet (Handicap anwenden).',
   'breakdown.handicapOff': 'Birdies und Eagles werden nach Bruttoschlägen bewertet.',
   'best.doubleBest': 'Double Best',
   'best.doubleBestNote': 'beide Bälle besser als die Gegner',
@@ -588,8 +593,7 @@ export const de: Record<MessageKey, Message> = {
     one: '{name}: +1 Extrapunkt',
     other: '{name}: +{count} Extrapunkte',
   },
-  'skins.scorecardTotal':
-    '{name}: {skins} Skins +{extra} Extrapunkte = {total} gesamt',
+  'skins.scorecardTotal': '{name}: {skins} Skins +{extra} Extrapunkte = {total} gesamt',
   'skins.headerNote': 'Skins + Extrapunkte',
   'skins.atStake': 'Im Pot',
   'skins.reservedBy': 'Reserviert von',
@@ -609,14 +613,14 @@ export const de: Record<MessageKey, Message> = {
     other: '{name}: {count} Schläge vor vom besten HCP',
   },
   'stableford.headerNote': 'Punkte pro Loch: Par 2, Birdie 3, Eagle 4, Bogey 1.',
-  'stableford.headerNetNote': 'Nettopunkte basierend auf dem Vorgabeindex (SI) des Lochs.',
+  'stableford.headerNetNote':
+    'Nettopunkte basierend auf dem Vorgabeindex (SI) des Lochs.',
 
   // Dots (Nine Dot / Six Dot)
   'dot.nineName': 'Nine Dot',
   'dot.sixName': 'Six Dot',
   'dot.title': 'Punkte',
-  'dot.description':
-    '{variant}: Jedes Loch verteilt {count} Punkte unter drei Spielern.',
+  'dot.description': '{variant}: Jedes Loch verteilt {count} Punkte unter drei Spielern.',
   'dot.headerNote': '{variant} · {count} Punkte pro Loch',
   'dot.column': 'P',
   'dot.columnAria': '{name}: Punkte für das Loch',
